@@ -1,7 +1,7 @@
 
-# PaperTrail — Order Tracking & Operations Management
+# DocLane — Order Tracking & Operations Management
 
-A lightweight operations management application built for PaperTrail to help its team track orders, identify delays, manage order progression, prioritise daily workloads and communicate efficiently with customers.
+A lightweight operations management application built for DocLane to help its team track orders, identify delays, manage order progression, prioritise daily workloads and communicate efficiently with customers.
 
 Customers can independently check their order status without contacting the operations team.
 
@@ -405,4 +405,4 @@ Total development time: [Enter actual total time]
 
 ---
 
-PaperTrail — Technical Assessment
+DocLane — Technical Assessment
