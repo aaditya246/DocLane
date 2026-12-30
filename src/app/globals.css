@@ -47,3 +47,108 @@ dd { margin: 0; }
 .steps li { padding: 4px 0; }
 .steps .current { font-weight: 700; }
 .steps .to-do { color: var(--muted); }
+
+
+
+/* Daily work queue navigation */
+
+.queue-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.queue-tab {
+  padding: 10px 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #374151;
+  background: #ffffff;
+  font-weight: 500;
+}
+
+.queue-tab:hover {
+  background: #f3f4f6;
+}
+
+.queue-tab.active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+/* Custom capacity form */
+
+.capacity-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  margin: 20px 0;
+  background: #f5f7fa;
+  border: 1px solid #dce1e7;
+  border-radius: 8px;
+}
+
+.capacity-form label {
+  font-weight: 600;
+}
+
+.capacity-form input {
+  width: 80px;
+  padding: 8px;
+  border: 1px solid #bfc5cc;
+  border-radius: 5px;
+}
+
+.capacity-form button {
+  padding: 9px 16px;
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.capacity-form button:hover {
+  background: #1e40af;
+}
+
+/* Work queue summary cards */
+
+.capacity-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0 24px;
+}
+
+.capacity-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #dce1e7;
+  border-radius: 8px;
+}
+
+.capacity-summary span {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.capacity-summary strong {
+  font-size: 26px;
+  color: #1e293b;
+}
+
+@media (max-width: 600px) {
+  .capacity-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
