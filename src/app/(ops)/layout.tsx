@@ -10,7 +10,7 @@ export default function OpsLayout({ children }: { children: ReactNode }) {
   return (
     <>
       <header className="bar">
-        <strong>PaperTrail operations</strong>
+        <strong>DocLane operations</strong>
         <nav>
           <Link href="/">All orders</Link>
           <Link href="/today">Today&apos;s 10</Link>

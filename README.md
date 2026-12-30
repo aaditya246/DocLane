@@ -405,4 +405,8 @@ Total development time: [Enter actual total time]
 
 ---
 
+<<<<<<< HEAD
 DocLane — Technical Assessment
+=======
+DocLane— Technical Assessment
+>>>>>>> 90c9675 (final changes)

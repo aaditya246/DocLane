@@ -76,14 +76,18 @@ export default async function OrderPage({ params }: Props) {
 
       {/* New customer status update feature */}
 
+
       <CopyStatusButton
         key={`${order.reference}-${order.stage}`}
+        email={order.email}
+        reference={order.reference}
         message={generateCustomerUpdate({
           reference: order.reference,
           customerName: order.customerName,
           stage: order.stage,
         })}
       />
+
 
       {/* Existing order history */}
 

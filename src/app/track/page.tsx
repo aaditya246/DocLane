@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { TrackForm } from "@/components/TrackForm";
 
-export const metadata: Metadata = { title: "Where is my order? | PaperTrail" };
+export const metadata: Metadata = { title: "Where is my order? | DocLane" };
 
 export default function TrackPage() {
   return (

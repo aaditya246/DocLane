@@ -47,7 +47,7 @@ export function generateCustomerUpdate(
     case "DELIVERED":
       status = "Delivered";
       description =
-        "Your document has been delivered. Thank you for choosing PaperTrail.";
+        "Your document has been delivered. Thank you for choosing DocLane.";
       break;
 
     case "ON_HOLD":
@@ -67,7 +67,7 @@ export function generateCustomerUpdate(
   return [
     `Hi ${firstName},`,
     "",
-    `Here is an update on your PaperTrail order (${order.reference}).`,
+    `Here is an update on your DocLane order (${order.reference}).`,
     "",
     `Current status: ${status}`,
     description,
@@ -75,6 +75,6 @@ export function generateCustomerUpdate(
     "Thank you for your patience.",
     "",
     "Regards,",
-    "PaperTrail Team",
+    "DocLane Team",
   ].join("\n");
 }

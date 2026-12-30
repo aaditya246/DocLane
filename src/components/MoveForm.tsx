@@ -6,7 +6,7 @@ import { nextStage, type Move } from "@/domain/moves";
 import { STAGE_LABELS, type Stage } from "@/domain/types";
 import { postJson } from "./postJson";
 
-const NAME_KEY = "papertrail.name";
+const NAME_KEY = "DocLane.name";
 
 type Props = { reference: string; stage: Stage; heldFrom: Stage | null };
 

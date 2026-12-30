@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
 
-export const metadata: Metadata = { title: "PaperTrail" };
+export const metadata: Metadata = {
+  title: "DocLane",
+  description: "Document tracking and operations management",
+};
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
